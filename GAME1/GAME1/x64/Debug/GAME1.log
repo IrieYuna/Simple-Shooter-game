@@ -1,0 +1,7 @@
+﻿  GAME1.cpp
+  Level.cpp
+D:\ProjectsCODE\GAME1\GAME1\Level.cpp(82,16): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+D:\ProjectsCODE\GAME1\GAME1\Level.cpp(82,18): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+  Player.cpp
+  Generating Code...
+  GAME1.vcxproj -> D:\ProjectsCODE\GAME1\x64\Debug\GAME1.exe
